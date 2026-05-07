@@ -1,0 +1,15 @@
+C:\Users\25-003s\source\repos\Employees -Pinto\Employees -Pinto\obj\Debug\Employees -Pinto.csproj.AssemblyReference.cache
+C:\Users\25-003s\source\repos\Employees -Pinto\Employees -Pinto\obj\Debug\MainWindow.g.cs
+C:\Users\25-003s\source\repos\Employees -Pinto\Employees -Pinto\obj\Debug\App.g.cs
+C:\Users\25-003s\source\repos\Employees -Pinto\Employees -Pinto\obj\Debug\Employees -Pinto_MarkupCompile.cache
+C:\Users\25-003s\source\repos\Employees -Pinto\Employees -Pinto\obj\Debug\Employees -Pinto_MarkupCompile.lref
+C:\Users\25-003s\source\repos\Employees -Pinto\Employees -Pinto\bin\Debug\Employees -Pinto.exe.config
+C:\Users\25-003s\source\repos\Employees -Pinto\Employees -Pinto\bin\Debug\Employees -Pinto.exe
+C:\Users\25-003s\source\repos\Employees -Pinto\Employees -Pinto\bin\Debug\Employees -Pinto.pdb
+C:\Users\25-003s\source\repos\Employees -Pinto\Employees -Pinto\obj\Debug\MainWindow.baml
+C:\Users\25-003s\source\repos\Employees -Pinto\Employees -Pinto\obj\Debug\Employees -Pinto.g.resources
+C:\Users\25-003s\source\repos\Employees -Pinto\Employees -Pinto\obj\Debug\Employees__Pinto.Properties.Resources.resources
+C:\Users\25-003s\source\repos\Employees -Pinto\Employees -Pinto\obj\Debug\Employees -Pinto.csproj.GenerateResource.cache
+C:\Users\25-003s\source\repos\Employees -Pinto\Employees -Pinto\obj\Debug\Employees -Pinto.csproj.CoreCompileInputs.cache
+C:\Users\25-003s\source\repos\Employees -Pinto\Employees -Pinto\obj\Debug\Employees -Pinto.exe
+C:\Users\25-003s\source\repos\Employees -Pinto\Employees -Pinto\obj\Debug\Employees -Pinto.pdb
